@@ -1,0 +1,1 @@
+Node.JS è un runtime JavaScript basato sul motore V8 di Chrome, concepito per essere asincrono e non bloccante.

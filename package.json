@@ -1,0 +1,12 @@
+{
+  "name": "concatenazionefrasi",
+  "version": "1.0.0",
+  "description": "Lettura e concatenazione numerata di frasi presenti nei file di testo nella cartella dati.",
+  "license": "ISC",
+  "author": "Nicola Schianchi",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

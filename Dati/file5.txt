@@ -1,0 +1,1 @@
+Scopo di questo programma: leggere tutti i file presenti nella cartella 'Dati' e stampare le frasi a schermo concatenandole in un'unica stringa e numerandole.
